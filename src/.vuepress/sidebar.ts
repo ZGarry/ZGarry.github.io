@@ -963,7 +963,14 @@ export default sidebar({
     }
   ]
 },
-    { text: "量化百策", link: "/posts/量化百策/" },
+    {
+      text: "量化百策",
+      link: "/posts/量化百策/",
+      collapsible: true,
+      children: [
+        { text: "量化百策-1 通过量化赚到alpha后，其他一切都不重要了", link: "/posts/量化百策/001-alpha.html" },
+      ],
+    },
     {
   "text": "其他文章",
   "children": [
