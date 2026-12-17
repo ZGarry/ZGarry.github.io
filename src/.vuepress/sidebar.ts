@@ -969,6 +969,7 @@ export default sidebar({
       collapsible: true,
       children: [
         { text: "量化百策-1 通过量化赚到alpha后，其他一切都不重要了", link: "/posts/量化百策/001-alpha.html" },
+        { text: "量化百策-2 把游戏和视频制作推河里，聚焦量化", link: "/posts/量化百策/002-focus-on-quant.html" },
       ],
     },
     {

@@ -74,7 +74,7 @@ onUnmounted(() => observer?.disconnect());
             <span class="ai-letterform" aria-hidden="true">Ai</span>
           </RouterLink>
         </div>
-        <p><RouterLink to="/posts/量化百策/">新系列：量化百策 · 第 1 篇已发布 ↗</RouterLink></p>
+        <p><RouterLink to="/posts/量化百策/">新系列：量化百策 · 第 2 篇已发布 ↗</RouterLink></p>
       </section>
 
       <section class="reading-section reveal" aria-labelledby="reading-title">
