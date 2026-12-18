@@ -1070,6 +1070,10 @@ export default sidebar({
     {
       "text": "#23 2026年中总结",
       "link": "/posts/文章/23 2026年中总结.html"
+    },
+    {
+      "text": "#24 对AI提问更大胆",
+      "link": "/posts/文章/24 对AI提问更大胆.html"
     }
   ]
 },
