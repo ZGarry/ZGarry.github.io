@@ -1,11 +1,13 @@
 import { defineClientConfig } from "@vuepress/client";
 import { defineAsyncComponent } from "vue";
+import SearchBox from "./SearchBox.vue";
 
 export default defineClientConfig({
   layouts: {
     PersonalHome: defineAsyncComponent(() => import("./layouts/PersonalHome.vue")),
   },
-  enhance({ router }) {
+  enhance({ app, router }) {
+    app.component("SearchBox", SearchBox);
     if (typeof window === "undefined") return;
 
     // An open tab can outlive a build and still refer to removed chunk files.
